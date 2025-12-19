@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3 uid="uid://bqdm5kla1f0h3"]
+
+[ext_resource type="Script" uid="uid://cyelr64sit7pp" path="res://unit_avoid/unit.gd" id="1_utgmv"]
+[ext_resource type="Script" uid="uid://kcg06bjhds7o" path="res://unit_avoid/unit_area_2d.gd" id="2_g03p7"]
+[ext_resource type="Texture2D" uid="uid://beb5b3hurk0d1" path="res://icon.svg" id="3_g03p7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yn10w"]
+radius = 26.172504
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wnmi3"]
+radius = 37.215588
+
+[node name="unit" type="CharacterBody2D"]
+script = ExtResource("1_utgmv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_yn10w")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_g03p7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_wnmi3")
+
+[node name="Sprite" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite"]
+rotation = 4.712389
+scale = Vector2(0.275, 0.275)
+texture = ExtResource("3_g03p7")
+
+[node name="rot" type="Node2D" parent="."]
+
+[node name="f" type="Node2D" parent="rot"]
+position = Vector2(-56.405, 0)
+
+[node name="b" type="Node2D" parent="rot"]
+position = Vector2(66.215, 0)
+
+[node name="l" type="Node2D" parent="rot"]
+position = Vector2(0, 55.44)
+
+[node name="r" type="Node2D" parent="rot"]
+position = Vector2(0, -46.63)

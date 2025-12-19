@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://chn6qtwyfot0t"]
+
+[ext_resource type="PackedScene" uid="uid://dlu343cdr7v8d" path="res://unit_avoid/commander.tscn" id="1_qi14c"]
+[ext_resource type="PackedScene" uid="uid://bqdm5kla1f0h3" path="res://unit_avoid/unit.tscn" id="2_0l237"]
+
+[node name="scene" type="Node2D"]
+
+[node name="commander" parent="." instance=ExtResource("1_qi14c")]
+
+[node name="unit" parent="." instance=ExtResource("2_0l237")]
+position = Vector2(-237, 0)
+
+[node name="unit2" parent="." instance=ExtResource("2_0l237")]
+position = Vector2(-234, -119)
+
+[node name="unit3" parent="." instance=ExtResource("2_0l237")]
+position = Vector2(-244, 118)
+
+[node name="unit4" parent="." instance=ExtResource("2_0l237")]
+position = Vector2(-353, 0)
