@@ -1,0 +1,85 @@
+[gd_scene load_steps=5 format=3 uid="uid://dxbwal2kq767d"]
+
+[ext_resource type="Script" uid="uid://bfuwloynsjyst" path="res://commander_player_Team1/player_units/Team1/Vehicle/tank_area_t_1_team_1_player.gd" id="1_3sx0n"]
+[ext_resource type="Texture2D" uid="uid://cybyag2xxvka4" path="res://assets/tank_pack/PNG/Default size/tankBody_blue_outline.png" id="2_60q44"]
+[ext_resource type="Texture2D" uid="uid://b3c0itejo2cxb" path="res://assets/tank_pack/PNG/Default size/tankBlue_barrel1_outline.png" id="3_pxw0i"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vjqcx"]
+radius = 21.01
+
+[node name="tank_t1_team1_player" type="Area2D"]
+collision_layer = 2147483648
+collision_mask = 2416443392
+script = ExtResource("1_3sx0n")
+
+[node name="body" type="Node2D" parent="."]
+
+[node name="TankBodyBlueOutline" type="Sprite2D" parent="body"]
+rotation = -1.5707964
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_60q44")
+
+[node name="l" type="Node2D" parent="body"]
+position = Vector2(0, -50)
+rotation = 1.5707964
+
+[node name="r" type="Node2D" parent="body"]
+position = Vector2(0, 50)
+rotation = 1.5707964
+
+[node name="b" type="Node2D" parent="body"]
+position = Vector2(-50, 0)
+rotation = 1.5707964
+
+[node name="f" type="Node2D" parent="body"]
+position = Vector2(50, 0)
+rotation = 1.5707964
+
+[node name="body_handle" type="Node2D" parent="."]
+
+[node name="f" type="Node2D" parent="body_handle"]
+position = Vector2(50, 0)
+
+[node name="barrel" type="Node2D" parent="."]
+
+[node name="TankBlueBarrel1Outline" type="Sprite2D" parent="barrel"]
+position = Vector2(4, 0)
+rotation = 1.5707964
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_pxw0i")
+
+[node name="barrel_handle" type="Node2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_vjqcx")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+path_desired_distance = 40.0
+target_desired_distance = 30.0
+path_search_max_polygons = 1024
+avoidance_enabled = true
+radius = 15.0
+max_neighbors = 3
+time_horizon_agents = 30.0
+time_horizon_obstacles = 10.0
+debug_enabled = true
+
+[node name="rot" type="Node2D" parent="."]
+
+[node name="f" type="Node2D" parent="rot"]
+position = Vector2(56.405, 4.9310815e-06)
+rotation = -3.1415925
+
+[node name="b" type="Node2D" parent="rot"]
+position = Vector2(-66.215, -5.7886987e-06)
+rotation = -3.1415925
+
+[node name="l" type="Node2D" parent="rot"]
+position = Vector2(4.8467186e-06, -55.44)
+rotation = -3.1415925
+
+[node name="r" type="Node2D" parent="rot"]
+position = Vector2(-4.076524e-06, 46.63)
+rotation = -3.1415925
+
+[connection signal="velocity_computed" from="NavigationAgent2D" to="." method="_on_navigation_agent_2d_velocity_computed"]

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cvjt5p0rw83v6"]
+
+[ext_resource type="Script" uid="uid://cwqxq1e3xj0sl" path="res://spiral/marker_land_units.gd" id="1_vpyqb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u1tej"]
+radius = 1.0
+
+[node name="maker" type="Area2D"]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_vpyqb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_u1tej")

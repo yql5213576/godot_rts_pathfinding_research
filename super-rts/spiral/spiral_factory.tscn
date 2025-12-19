@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://b4q0l6281fvci"]
+
+[ext_resource type="Script" uid="uid://60rcbjauaokg" path="res://spiral/spiral_factory.gd" id="1_17r6f"]
+[ext_resource type="Shape2D" uid="uid://b1i2rmp7aq3cc" path="res://spiral/spiral_factory.tres" id="2_5wgip"]
+
+[node name="spiral" type="Node2D"]
+script = ExtResource("1_17r6f")
+
+[node name="handle" type="Node2D" parent="."]
+rotation = 6.2831855
+
+[node name="collision_point" type="Area2D" parent="handle"]
+position = Vector2(0, 100)
+collision_layer = 2
+collision_mask = 2416443402
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="handle/collision_point"]
+shape = ExtResource("2_5wgip")

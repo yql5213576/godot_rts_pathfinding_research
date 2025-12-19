@@ -1,0 +1,822 @@
+[gd_scene load_steps=26 format=3 uid="uid://e4abooki8vj"]
+
+[ext_resource type="Script" uid="uid://bds3f8nbv8v7y" path="res://commander_player_Team1/commander_player.gd" id="1_31r4i"]
+[ext_resource type="Texture2D" uid="uid://chac0030rqeuk" path="res://assets/My_UI/box2.png" id="2_4u5f8"]
+[ext_resource type="Texture2D" uid="uid://dfjk7g62couvt" path="res://assets/kenney_cursor-pack/PNG/Basic/Default/navigation_w.png" id="3_xu7xl"]
+[ext_resource type="Texture2D" uid="uid://bfwa1y7rchl68" path="res://assets/kenney_cursor-pack/PNG/Basic/Default/navigation_e.png" id="4_ievb1"]
+[ext_resource type="Texture2D" uid="uid://t7tcun3h5ala" path="res://assets/My_UI/box.png" id="5_ievb1"]
+[ext_resource type="Texture2D" uid="uid://dvwr3ssljjthh" path="res://commander_player_Team1/player_units/Team1/icons/factory.png" id="6_hinin"]
+[ext_resource type="Texture2D" uid="uid://c63dgnd6iom5u" path="res://commander_player_Team1/player_units/Team1/icons/tank-t1.png" id="7_oeifs"]
+[ext_resource type="Texture2D" uid="uid://cvipksa5br0vp" path="res://commander_player_Team1/player_units/Team1/icons/box.png" id="7_r5byn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4u5f8"]
+radius = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31r4i"]
+bg_color = Color(0, 0, 0, 0.5176471)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jxpjn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xu7xl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ievb1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hinin"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p37xl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_obu2x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ievb1"]
+bg_color = Color(0, 0.62719697, 0.9897129, 0.5529412)
+
+[sub_resource type="LabelSettings" id="LabelSettings_hinin"]
+font_size = 20
+font_color = Color(0, 1, 1, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iy2io"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b2wru"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ttvkj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vur1r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iml84"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fxc6n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dl1pk"]
+
+[node name="commander_player" type="Node2D"]
+script = ExtResource("1_31r4i")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="mouse_point" type="Node2D" parent="."]
+
+[node name="Point" type="Area2D" parent="mouse_point"]
+collision_layer = 4
+collision_mask = 2415919105
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="mouse_point/Point"]
+shape = SubResource("CircleShape2D_4u5f8")
+
+[node name="Selection" type="Area2D" parent="mouse_point"]
+collision_layer = 4
+collision_mask = 2147483648
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="mouse_point/Selection"]
+
+[node name="Polygon2D" type="Polygon2D" parent="mouse_point/Selection"]
+color = Color(1, 1, 1, 0.23921569)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 1, 0, 1)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -263.99988
+offset_top = -343.0
+offset_right = -9.999878
+offset_bottom = -10.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_31r4i")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/PanelContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer_type_building" type="ScrollContainer" parent="CanvasLayer/PanelContainer/MarginContainer"]
+visible = false
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building"]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit_type" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_xu7xl")
+
+[node name="left" type="TextureButton" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("2_4u5f8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit_type/left"]
+layout_mode = 0
+offset_right = 49.999878
+offset_bottom = 50.0
+mouse_filter = 2
+texture = ExtResource("3_xu7xl")
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(124.52, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_ievb1")
+
+[node name="right" type="TextureButton" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("2_4u5f8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit_type/right"]
+layout_mode = 0
+offset_right = 49.999878
+offset_bottom = 50.0
+mouse_filter = 2
+texture = ExtResource("4_ievb1")
+
+[node name="HSeparator3" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_hinin")
+
+[node name="VSeparator2" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit1" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit1"]
+custom_minimum_size = Vector2(8.845, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit1" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit1"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar1" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit1/Unit1"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_obu2x")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit1/Unit1/ProgressBar1"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit1"]
+custom_minimum_size = Vector2(18.665, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit2" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit1"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit1/Unit2"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_iy2io")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit1/Unit2/ProgressBar2"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VSeparator3" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit2" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2"]
+custom_minimum_size = Vector2(8.845, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit1" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar1" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2/Unit1"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_b2wru")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2/Unit1/ProgressBar1"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2"]
+custom_minimum_size = Vector2(18.665, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit2" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("6_hinin")
+expand_mode = 1
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2/Unit2"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_ttvkj")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2/Unit2/ProgressBar2"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VSeparator4" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit3" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit3"]
+custom_minimum_size = Vector2(8.845, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit1" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit3"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar1" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit3/Unit1"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_vur1r")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit3/Unit1/ProgressBar1"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit3"]
+custom_minimum_size = Vector2(18.665, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit2" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit3"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit3/Unit2"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_iml84")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit3/Unit2/ProgressBar2"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VSeparator5" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit4" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit4"]
+custom_minimum_size = Vector2(8.845, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit1" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit4"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar1" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit4/Unit1"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_fxc6n")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit4/Unit1/ProgressBar1"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit4"]
+custom_minimum_size = Vector2(18.665, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit2" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit4"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit4/Unit2"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_dl1pk")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit4/Unit2/ProgressBar2"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScrollContainer_type_vehicle" type="ScrollContainer" parent="CanvasLayer/PanelContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle"]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit_type" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_xu7xl")
+
+[node name="left" type="TextureButton" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("2_4u5f8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit_type/left"]
+layout_mode = 0
+offset_right = 49.999878
+offset_bottom = 50.0
+mouse_filter = 2
+texture = ExtResource("3_xu7xl")
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(124.52, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_ievb1")
+
+[node name="right" type="TextureButton" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("2_4u5f8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit_type/right"]
+layout_mode = 0
+offset_right = 49.999878
+offset_bottom = 50.0
+mouse_filter = 2
+texture = ExtResource("4_ievb1")
+
+[node name="HSeparator3" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit_type"]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_hinin")
+
+[node name="VSeparator2" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit1" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1"]
+custom_minimum_size = Vector2(8.845, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit1" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("7_oeifs")
+expand_mode = 1
+
+[node name="ProgressBar1" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1/Unit1"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 20
+theme_override_styles/background = SubResource("StyleBoxEmpty_obu2x")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1/Unit1/ProgressBar1"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1"]
+custom_minimum_size = Vector2(18.665, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit2" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1/Unit2"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_iy2io")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1/Unit2/ProgressBar2"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VSeparator3" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit2" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit2"]
+custom_minimum_size = Vector2(8.845, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit1" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit2"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar1" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit2/Unit1"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_b2wru")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit2/Unit1/ProgressBar1"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit2"]
+custom_minimum_size = Vector2(18.665, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit2" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit2"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("7_r5byn")
+expand_mode = 1
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit2/Unit2"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_ttvkj")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit2/Unit2/ProgressBar2"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VSeparator4" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit3" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit3"]
+custom_minimum_size = Vector2(8.845, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit1" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit3"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar1" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit3/Unit1"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_vur1r")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit3/Unit1/ProgressBar1"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit3"]
+custom_minimum_size = Vector2(18.665, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit2" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit3"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit3/Unit2"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_iml84")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit3/Unit2/ProgressBar2"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VSeparator5" type="VSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+custom_minimum_size = Vector2(0, 6.61)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jxpjn")
+
+[node name="HBoxContainer_unit4" type="HBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit4"]
+custom_minimum_size = Vector2(8.845, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit1" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit4"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar1" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit4/Unit1"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_fxc6n")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit4/Unit1/ProgressBar1"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit4"]
+custom_minimum_size = Vector2(18.665, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_p37xl")
+
+[node name="Unit2" type="TextureRect" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit4"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("5_ievb1")
+expand_mode = 1
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit4/Unit2"]
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_dl1pk")
+theme_override_styles/fill = SubResource("StyleBoxFlat_ievb1")
+show_percentage = false
+
+[node name="ready_text" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit4/Unit2/ProgressBar2"]
+visible = false
+layout_mode = 0
+offset_right = 99.99988
+offset_bottom = 50.0
+text = "ready"
+label_settings = SubResource("LabelSettings_hinin")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="mouse_entered" from="CanvasLayer/PanelContainer" to="." method="_on_panel_container_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/PanelContainer" to="." method="_on_panel_container_mouse_exited"]
+[connection signal="gui_input" from="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2/Unit2" to="." method="_on_factory_gui_input"]
+[connection signal="mouse_entered" from="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2/Unit2" to="." method="_on_factory_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_building/VBoxContainer/HBoxContainer_unit2/Unit2" to="." method="_on_factory_mouse_exited"]
+[connection signal="gui_input" from="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1/Unit1" to="." method="_on_t1_tank_gui_input"]
+[connection signal="mouse_entered" from="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1/Unit1" to="." method="_on_t1_tank_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/PanelContainer/MarginContainer/ScrollContainer_type_vehicle/VBoxContainer/HBoxContainer_unit1/Unit1" to="." method="_on_t1_tank_mouse_exited"]

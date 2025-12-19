@@ -1,0 +1,1635 @@
+[gd_scene load_steps=19 format=3 uid="uid://b07n1rmcvdjat"]
+
+[ext_resource type="Script" uid="uid://7fdbws6l3byl" path="res://main_menu/players_select/players_select.gd" id="1_wvce5"]
+[ext_resource type="Texture2D" uid="uid://bj0stsakl514h" path="res://icon.svg" id="2_tp5lw"]
+[ext_resource type="Texture2D" uid="uid://dyqqr803ai60j" path="res://assets/kenney_cursor-pack/PNG/Basic/Default/cross_large.png" id="3_jy66p"]
+[ext_resource type="Texture2D" uid="uid://cpmc4crl4fixy" path="res://assets/kenney_cursor-pack/PNG/Basic/Default/cross_small.png" id="4_13s4i"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ltura"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wvce5"]
+bg_color = Color(0, 0, 0, 0.40392157)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tp5lw"]
+bg_color = Color(0, 0, 0, 0.72156864)
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oe305"]
+bg_color = Color(0, 0, 0, 0.72156864)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jy66p"]
+bg_color = Color(0, 0, 0, 0.72156864)
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_13s4i"]
+bg_color = Color(0, 0, 0, 0.72156864)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vpnud"]
+bg_color = Color(0, 0.6392096, 0.9411779, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_no5ck"]
+bg_color = Color(3.6098064e-07, 0.2054748, 0.31877273, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dopqe"]
+bg_color = Color(0.638411, 0.8473345, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tp5lw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oe305"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i5tbc"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1lcmc"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wtfsj"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="players_select" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wvce5")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ltura")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer"]
+custom_minimum_size = Vector2(600, 300)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wvce5")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/PanelContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer_left" type="VBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="teams_label" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(78.28, 0)
+layout_mode = 2
+
+[node name="factions" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(100.415, 0)
+layout_mode = 2
+text = "factions"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="players" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(100.415, 0)
+layout_mode = 2
+text = "players"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="colors" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(100.415, 0)
+layout_mode = 2
+text = "colors"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="teams" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(100.415, 0)
+layout_mode = 2
+text = "teams"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="positions" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(100.415, 0)
+layout_mode = 2
+text = "positions"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/teams_label"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator2" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="team1" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="num" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+layout_mode = 2
+text = "1"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="factions_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "Team1"
+popup/item_0/id = 0
+popup/item_1/text = "Team2"
+popup/item_1/id = 1
+popup/item_2/text = "Team3"
+popup/item_2/id = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="player_type_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "User"
+popup/item_0/id = 0
+popup/item_1/text = "Ai"
+popup/item_1/id = 1
+popup/item_2/text = "None"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="color_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 4
+popup/item_0/text = "blue"
+popup/item_0/id = 0
+popup/item_1/text = "red"
+popup/item_1/id = 1
+popup/item_2/text = "yellow"
+popup/item_2/id = 2
+popup/item_3/text = "green"
+popup/item_3/id = 3
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="team_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="position_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team1"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator3" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="team2" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="num" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+layout_mode = 2
+text = "2"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="factions_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "Team1"
+popup/item_0/id = 0
+popup/item_1/text = "Team2"
+popup/item_1/id = 1
+popup/item_2/text = "Team3"
+popup/item_2/id = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="player_type_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "User"
+popup/item_0/id = 0
+popup/item_1/text = "Ai"
+popup/item_1/id = 1
+popup/item_2/text = "None"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="color_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 4
+popup/item_0/text = "blue"
+popup/item_0/id = 0
+popup/item_1/text = "red"
+popup/item_1/id = 1
+popup/item_2/text = "yellow"
+popup/item_2/id = 2
+popup/item_3/text = "green"
+popup/item_3/id = 3
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="team_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="position_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team2"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator4" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="team3" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="num" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+layout_mode = 2
+text = "3"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="factions_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "Team1"
+popup/item_0/id = 0
+popup/item_1/text = "Team2"
+popup/item_1/id = 1
+popup/item_2/text = "Team3"
+popup/item_2/id = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="player_type_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "User"
+popup/item_0/id = 0
+popup/item_1/text = "Ai"
+popup/item_1/id = 1
+popup/item_2/text = "None"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="color_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 4
+popup/item_0/text = "blue"
+popup/item_0/id = 0
+popup/item_1/text = "red"
+popup/item_1/id = 1
+popup/item_2/text = "yellow"
+popup/item_2/id = 2
+popup/item_3/text = "green"
+popup/item_3/id = 3
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="team_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="position_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team3"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator5" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="team4" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="num" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+layout_mode = 2
+text = "4"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="factions_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "Team1"
+popup/item_0/id = 0
+popup/item_1/text = "Team2"
+popup/item_1/id = 1
+popup/item_2/text = "Team3"
+popup/item_2/id = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="player_type_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "User"
+popup/item_0/id = 0
+popup/item_1/text = "Ai"
+popup/item_1/id = 1
+popup/item_2/text = "None"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="color_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 4
+popup/item_0/text = "blue"
+popup/item_0/id = 0
+popup/item_1/text = "red"
+popup/item_1/id = 1
+popup/item_2/text = "yellow"
+popup/item_2/id = 2
+popup/item_3/text = "green"
+popup/item_3/id = 3
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="team_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="position_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team4"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator6" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="team5" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="num" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+layout_mode = 2
+text = "5"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="factions_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "Team1"
+popup/item_0/id = 0
+popup/item_1/text = "Team2"
+popup/item_1/id = 1
+popup/item_2/text = "Team3"
+popup/item_2/id = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="player_type_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "User"
+popup/item_0/id = 0
+popup/item_1/text = "Ai"
+popup/item_1/id = 1
+popup/item_2/text = "None"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="color_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 4
+popup/item_0/text = "blue"
+popup/item_0/id = 0
+popup/item_1/text = "red"
+popup/item_1/id = 1
+popup/item_2/text = "yellow"
+popup/item_2/id = 2
+popup/item_3/text = "green"
+popup/item_3/id = 3
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="team_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="position_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team5"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator7" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="team6" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="num" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+layout_mode = 2
+text = "6"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="factions_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "Team1"
+popup/item_0/id = 0
+popup/item_1/text = "Team2"
+popup/item_1/id = 1
+popup/item_2/text = "Team3"
+popup/item_2/id = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="player_type_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "User"
+popup/item_0/id = 0
+popup/item_1/text = "Ai"
+popup/item_1/id = 1
+popup/item_2/text = "None"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="color_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 4
+popup/item_0/text = "blue"
+popup/item_0/id = 0
+popup/item_1/text = "red"
+popup/item_1/id = 1
+popup/item_2/text = "yellow"
+popup/item_2/id = 2
+popup/item_3/text = "green"
+popup/item_3/id = 3
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="team_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="position_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team6"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator8" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="team7" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="num" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+layout_mode = 2
+text = "7"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="factions_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "Team1"
+popup/item_0/id = 0
+popup/item_1/text = "Team2"
+popup/item_1/id = 1
+popup/item_2/text = "Team3"
+popup/item_2/id = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="player_type_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "User"
+popup/item_0/id = 0
+popup/item_1/text = "Ai"
+popup/item_1/id = 1
+popup/item_2/text = "None"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="color_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 4
+popup/item_0/text = "blue"
+popup/item_0/id = 0
+popup/item_1/text = "red"
+popup/item_1/id = 1
+popup/item_2/text = "yellow"
+popup/item_2/id = 2
+popup/item_3/text = "green"
+popup/item_3/id = 3
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="team_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="position_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team7"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator9" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="team8" type="HBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+layout_mode = 2
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="num" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+layout_mode = 2
+text = "8"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="factions_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "Team1"
+popup/item_0/id = 0
+popup/item_1/text = "Team2"
+popup/item_1/id = 1
+popup/item_2/text = "Team3"
+popup/item_2/id = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="player_type_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 3
+popup/item_0/text = "User"
+popup/item_0/id = 0
+popup/item_1/text = "Ai"
+popup/item_1/id = 1
+popup/item_2/text = "None"
+popup/item_2/id = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="color_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 4
+popup/item_0/text = "blue"
+popup/item_0/id = 0
+popup/item_1/text = "red"
+popup/item_1/id = 1
+popup/item_2/text = "yellow"
+popup/item_2/id = 2
+popup/item_3/text = "green"
+popup/item_3/id = 3
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="team_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="position_menu" type="MenuButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_tp5lw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oe305")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jy66p")
+theme_override_styles/focus = SubResource("StyleBoxFlat_13s4i")
+text = "              "
+flat = false
+item_count = 8
+popup/item_0/text = "1"
+popup/item_0/id = 0
+popup/item_1/text = "2"
+popup/item_1/id = 1
+popup/item_2/text = "3"
+popup/item_2/id = 2
+popup/item_3/text = "4"
+popup/item_3/id = 3
+popup/item_4/text = "5"
+popup/item_4/id = 4
+popup/item_5/text = "6"
+popup/item_5/id = 5
+popup/item_6/text = "7"
+popup/item_6/id = 6
+popup/item_7/text = "8"
+popup/item_7/id = 7
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left/team8"]
+custom_minimum_size = Vector2(29.73, 0)
+layout_mode = 2
+
+[node name="VSeparator10" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_left"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="VBoxContainer_right" type="VBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="VSeparator4" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right"]
+custom_minimum_size = Vector2(0, 44.07)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right"]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("2_tp5lw")
+expand_mode = 1
+
+[node name="map_name" type="Label" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right"]
+layout_mode = 2
+text = "map"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right"]
+custom_minimum_size = Vector2(0, 44.07)
+layout_mode = 2
+
+[node name="start" type="Button" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_vpnud")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_no5ck")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dopqe")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_tp5lw")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oe305")
+text = "Start"
+
+[node name="VSeparator2" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="maps" type="Button" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_vpnud")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_no5ck")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dopqe")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_tp5lw")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_oe305")
+text = "maps"
+
+[node name="VSeparator3" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer"]
+custom_minimum_size = Vector2(18.815, 0)
+layout_mode = 2
+
+[node name="VBoxContainer_quit" type="VBoxContainer" parent="MarginContainer/PanelContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_quit"]
+custom_minimum_size = Vector2(0, 19.52)
+layout_mode = 2
+
+[node name="quit_button" type="TextureButton" parent="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_quit"]
+layout_mode = 2
+texture_normal = ExtResource("3_jy66p")
+texture_pressed = ExtResource("3_jy66p")
+texture_hover = ExtResource("4_13s4i")
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/PanelContainer/HBoxContainer"]
+custom_minimum_size = Vector2(18.815, 0)
+layout_mode = 2
+
+[node name="MarginContainer_maps" type="MarginContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.357513
+offset_top = -31.375
+offset_right = 20.357513
+offset_bottom = 31.375
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer_maps"]
+custom_minimum_size = Vector2(235.345, 350)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_i5tbc")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer_maps/PanelContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer_maps/PanelContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer_maps/PanelContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer_maps/PanelContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer_maps/PanelContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(200, 327.115)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1lcmc")
+horizontal_scroll_mode = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer_maps/PanelContainer/HBoxContainer/VBoxContainer/ScrollContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="Button_map1" type="Button" parent="MarginContainer_maps/PanelContainer/HBoxContainer/VBoxContainer/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+text = "map1"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer_maps/PanelContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer_maps/PanelContainer/HBoxContainer/VBoxContainer3"]
+custom_minimum_size = Vector2(0, 7.665)
+layout_mode = 2
+
+[node name="quit_button_maps" type="TextureButton" parent="MarginContainer_maps/PanelContainer/HBoxContainer/VBoxContainer3"]
+layout_mode = 2
+texture_normal = ExtResource("3_jy66p")
+texture_pressed = ExtResource("3_jy66p")
+texture_hover = ExtResource("4_13s4i")
+
+[node name="MarginContainer_error_alerts" type="MarginContainer" parent="."]
+visible = false
+custom_minimum_size = Vector2(204.495, 208.785)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer_error_alerts"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wtfsj")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer_error_alerts/PanelContainer"]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer_error_alerts/PanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer_error_alerts/PanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer_error_alerts/PanelContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer_error_alerts/PanelContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(182.395, 190.64)
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer_error_alerts/PanelContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="quit_button" type="TextureButton" parent="MarginContainer_error_alerts/PanelContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("3_jy66p")
+texture_pressed = ExtResource("3_jy66p")
+texture_hover = ExtResource("4_13s4i")
+
+[connection signal="button_down" from="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right/start" to="." method="_on_start_button_down"]
+[connection signal="button_down" from="MarginContainer/PanelContainer/HBoxContainer/VBoxContainer_right/maps" to="." method="_on_maps_button_down"]
+[connection signal="button_down" from="MarginContainer_maps/PanelContainer/HBoxContainer/VBoxContainer/ScrollContainer/VBoxContainer/Button_map1" to="." method="_on_button_map_1_button_down"]
+[connection signal="button_down" from="MarginContainer_maps/PanelContainer/HBoxContainer/VBoxContainer3/quit_button_maps" to="." method="_on_quit_button_maps_button_down"]

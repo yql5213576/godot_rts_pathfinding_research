@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://bqkv0mxrvpdhi"]
+
+[ext_resource type="Script" uid="uid://d0u4o8ua2fyr1" path="res://maps/map1/tree1/tree_1.gd" id="1_71uqq"]
+[ext_resource type="Texture2D" uid="uid://d0eigkt7omyvn" path="res://assets/tank_pack/PNG/Retina/treeGreen_large.png" id="2_wici8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3ni38"]
+radius = 24.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7nt3j"]
+radius = 83.33333
+
+[node name="tree1" type="StaticBody2D"]
+scale = Vector2(0.3, 0.3)
+collision_layer = 524288
+collision_mask = 2416443393
+script = ExtResource("1_71uqq")
+
+[node name="TreeGreenLarge" type="Sprite2D" parent="."]
+texture = ExtResource("2_wici8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_3ni38")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 2416443400
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_7nt3j")
